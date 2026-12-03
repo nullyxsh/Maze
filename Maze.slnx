@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="TryingSFML/TryingSFML.vcxproj" Id="6ba795c1-d204-46f5-8a25-2c2446758b34" />
+  <Project Path="Project/Project.vcxproj" Id="6ba795c1-d204-46f5-8a25-2c2446758b34" />
 </Solution>
